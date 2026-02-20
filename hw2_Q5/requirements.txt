@@ -1,0 +1,9 @@
+numpy==1.26.4
+gymnasium[mujoco]
+tensorboard==2.10.0
+tensorboardX==2.5.1
+matplotlib
+torch==1.12.1
+pyvirtualdisplay
+IPython
+gym-notebook-wrapper
